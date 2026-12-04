@@ -54,3 +54,20 @@ int Card:: geteCosto() const {
 int Card:: getPunteggio() const {
     return punteggio;
 }
+
+void Card:: impostaBersaglio(int idGiocatore, int idCarta){
+    if (type =! CardType::Pointer){
+       throw std::logic_error("Solo Pointer può avere un bersaglio");
+    }
+    idCartaPuntata = idCarta;
+    idGiocatorePuntato = idGiocatore;
+
+}
+
+int Card::getIdCartaPuntata() const{
+    return idCartaPuntata;
+}
+
+int Card::getIdGiocatorePuntato() const{
+    return idCartaGiocatorePuntato;
+}

@@ -20,7 +20,8 @@ inline static int contatore =0;
     CardType type;
     int costo;
     int punteggio;
-
+    int idGiocatorePuntato = -1;
+    int idCartaPuntata = -1;
 public: Card( CardType type);
 
 
@@ -32,5 +33,10 @@ int geteCosto() const;
 
 int getPunteggio() const ;
 
+void impostaBersaglio(int idGiocatore, int idCarta);
+
+int getIdCartaPuntata() const;
+
+int getIdGiocatorePuntato() const;
 };
 #endif // CARD_HPP

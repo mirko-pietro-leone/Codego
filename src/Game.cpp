@@ -142,7 +142,7 @@ void Game::eseguiTurno(const std::vector<Scelta>& indicescelti){
     }
 
     for(size_t i=0; i<giocatori.size(); i++){                       // gestione delle carte 
-        bool risultato = gestisciCarta(i,std::move(carteScelte[i]));
+        bool risultato = gestisciCarta(i, std::move(carteScelte[i]), indicescelti[i].indiceBersaglio);
         if(!risultato){
             fineRound = true;
         }
@@ -213,4 +213,8 @@ bool Game:: gestisciPop( std::size_t indiceBersaglio){
         return false;
     }
    return giocatori[indiceBersaglio].rimuoviultimacarta();
+}
+
+bool Game::gestisciPointer(std::size_t indiceGiocatore,Card&& carta,std::size_t indiceBersaglio,std::size_t indiceCartaBersaglio){
+       
 }

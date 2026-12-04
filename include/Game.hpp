@@ -22,7 +22,8 @@ class Game {
     bool gestisciCarta(std::size_t indiceGiocatore, Card&& carta,std::size_t indiceBersaglio);
     bool gestisciPop(std::size_t indiceBersaglio);
     bool bersaglioValido(std::size_t indiceBersaglio) const;
-
+    bool gestisciPointer(std::size_t indiceGiocatore,Card&& carta,std::size_t indiceBersaglio,std::size_t indiceCartaBersaglio);
+    
     public:
     Game(int numeroPlayer);
     void inizializzaRound();
